@@ -1,0 +1,48 @@
+id,surviving_id,reason
+5,,invalid: unusable email
+21,,invalid: unusable email
+24,2,merged duplicate
+45,,invalid: unusable email
+48,,invalid: move_date before 2026-11-01
+61,7,merged duplicate
+63,46,merged duplicate
+81,,junk: blank name/email/phone; invalid: unusable email; invalid: blank/unparseable move_date
+100,64,merged duplicate
+126,30,merged duplicate
+129,44,merged duplicate
+131,117,merged duplicate
+147,,invalid: unusable email
+152,,invalid: move_date before 2026-11-01
+154,,junk: fake/test token in name/email; invalid: blank/unparseable move_date
+160,97,merged duplicate
+166,73,merged duplicate
+169,103,merged duplicate
+173,171,merged duplicate
+175,22,merged duplicate
+179,,invalid: unusable email
+190,88,merged duplicate
+192,,invalid: unusable email
+200,,invalid: unusable email
+214,,junk: fake/test token in name/email; invalid: unusable email; invalid: blank/unparseable move_date
+215,9,merged duplicate
+220,,invalid: move_date before 2026-11-01
+227,109,merged duplicate
+229,226,merged duplicate
+233,174,merged duplicate
+234,91,merged duplicate
+240,95,merged duplicate
+250,243,merged duplicate
+251,1,merged duplicate
+252,167,merged duplicate
+259,145,merged duplicate
+260,163,merged duplicate
+261,194,merged duplicate
+265,206,merged duplicate
+270,178,merged duplicate
+271,107,merged duplicate
+277,17,merged duplicate
+281,,invalid: unusable email
+282,70,merged duplicate
+287,,invalid: unusable email
+288,217,merged duplicate
+289,195,merged duplicate

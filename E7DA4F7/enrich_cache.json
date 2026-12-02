@@ -1,0 +1,1242 @@
+{
+  "aisha.alvarez593@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-05-25",
+    "risk_score": 59
+  },
+  "aisha.ito757@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-01-20",
+    "risk_score": 28
+  },
+  "aisha.kim424+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-05-27",
+    "risk_score": null
+  },
+  "aisha.kim424@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-05-08",
+    "risk_score": 95
+  },
+  "aisha.lund145@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-06",
+    "risk_score": 42
+  },
+  "aisha.moreau501@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-07-08",
+    "risk_score": 50
+  },
+  "aisha.ortiz963@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-09-13",
+    "risk_score": 51
+  },
+  "aisha.singh798@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-06",
+    "risk_score": 94
+  },
+  "aisha.smith220@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-09-18",
+    "risk_score": 81
+  },
+  "aisha.smith824@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-11",
+    "risk_score": 41
+  },
+  "aisha.weber42@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-10-08",
+    "risk_score": 35
+  },
+  "aisha.wong958@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-13",
+    "risk_score": 27
+  },
+  "carlos.alvarez729@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-19",
+    "risk_score": 42
+  },
+  "carlos.baptiste113@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-03",
+    "risk_score": 42
+  },
+  "carlos.fox713@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-04-19",
+    "risk_score": 8
+  },
+  "carlos.hale557@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-10-03",
+    "risk_score": 76
+  },
+  "carlos.kim39@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-06-16",
+    "risk_score": 64
+  },
+  "carlos.kim911@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-11-02",
+    "risk_score": 84
+  },
+  "carlos.lund996@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-05-25",
+    "risk_score": 23
+  },
+  "carlos.ortiz703@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-24",
+    "risk_score": 29
+  },
+  "carlos.ortiz742@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-27",
+    "risk_score": 76
+  },
+  "carlos.reid569@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-09-02",
+    "risk_score": 17
+  },
+  "carlos.shah810@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-03",
+    "risk_score": 64
+  },
+  "carlos.wong915@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-22",
+    "risk_score": 86
+  },
+  "chen.hale859@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-10-08",
+    "risk_score": 56
+  },
+  "chen.lund713@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-19",
+    "risk_score": 18
+  },
+  "chen.reid46@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-07-18",
+    "risk_score": 50
+  },
+  "chen.reid582@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-02",
+    "risk_score": 58
+  },
+  "chen.shah137@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-06-19",
+    "risk_score": 66
+  },
+  "chen.singh202@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-08-27",
+    "risk_score": 76
+  },
+  "dana.cruz241@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-09-09",
+    "risk_score": 65
+  },
+  "dana.haddad285@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-03-11",
+    "risk_score": 72
+  },
+  "dana.hale447@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-09-13",
+    "risk_score": 97
+  },
+  "dana.hale792@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-09",
+    "risk_score": 18
+  },
+  "dana.mendez764@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-03-19",
+    "risk_score": 66
+  },
+  "dana.moreau175+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-09-27",
+    "risk_score": null
+  },
+  "dana.moreau175@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-07-26",
+    "risk_score": 14
+  },
+  "dana.patel414@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-06-27",
+    "risk_score": 89
+  },
+  "dana.petrov335@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-03",
+    "risk_score": 41
+  },
+  "dev.alvarez718@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-09-12",
+    "risk_score": 43
+  },
+  "dev.baptiste273@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-02-26",
+    "risk_score": 73
+  },
+  "dev.baptiste697@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-01-17",
+    "risk_score": 8
+  },
+  "dev.clark961@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-06-05",
+    "risk_score": 79
+  },
+  "dev.fox452@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-12",
+    "risk_score": 54
+  },
+  "dev.fox477@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-03-14",
+    "risk_score": 41
+  },
+  "dev.fox737@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-23",
+    "risk_score": 38
+  },
+  "dev.haddad720@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-09-02",
+    "risk_score": 16
+  },
+  "dev.hale52@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-06-11",
+    "risk_score": 47
+  },
+  "dev.khan707@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-09",
+    "risk_score": 95
+  },
+  "dev.reid71+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-01-17",
+    "risk_score": null
+  },
+  "dev.reid71@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-03-15",
+    "risk_score": 53
+  },
+  "dev.rossi803@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-22",
+    "risk_score": 30
+  },
+  "emily.fox463@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-06-01",
+    "risk_score": 25
+  },
+  "emily.fox483@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-04-07",
+    "risk_score": 22
+  },
+  "emily.ito438@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-03-06",
+    "risk_score": 61
+  },
+  "emily.ito551@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-13",
+    "risk_score": 74
+  },
+  "emily.lund679@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-09-12",
+    "risk_score": 42
+  },
+  "emily.mendez692@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-25",
+    "risk_score": 25
+  },
+  "emily.moreau36@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-15",
+    "risk_score": 96
+  },
+  "emily.reid850@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-04-21",
+    "risk_score": 54
+  },
+  "emily.rossi304@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-09",
+    "risk_score": 9
+  },
+  "emily.shah707@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-09-25",
+    "risk_score": 56
+  },
+  "emily.shah884@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-06-17",
+    "risk_score": 57
+  },
+  "emily.singh769@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-02-26",
+    "risk_score": 8
+  },
+  "grace.baptiste552@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-13",
+    "risk_score": 98
+  },
+  "grace.brown373@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-21",
+    "risk_score": 66
+  },
+  "grace.hale417@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-20",
+    "risk_score": 14
+  },
+  "grace.khan557@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-07-03",
+    "risk_score": 42
+  },
+  "grace.khan774@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-01",
+    "risk_score": 65
+  },
+  "grace.moreau688@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-05-25",
+    "risk_score": 92
+  },
+  "grace.rossi616@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-16",
+    "risk_score": 78
+  },
+  "grace.singh32@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-17",
+    "risk_score": 14
+  },
+  "grace.singh382@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-08-22",
+    "risk_score": 58
+  },
+  "grace.smith574@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-02-14",
+    "risk_score": 84
+  },
+  "grace.smith944@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-05-01",
+    "risk_score": 27
+  },
+  "grace.wong576@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-07-20",
+    "risk_score": 29
+  },
+  "hannah.cruz903@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-09-01",
+    "risk_score": 17
+  },
+  "hannah.fox618@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-24",
+    "risk_score": 76
+  },
+  "hannah.lund701@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-18",
+    "risk_score": 24
+  },
+  "hannah.ortiz429+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-01-17",
+    "risk_score": null
+  },
+  "hannah.ortiz429@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-07-08",
+    "risk_score": 93
+  },
+  "hannah.shah530@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-02-21",
+    "risk_score": 32
+  },
+  "hannah.singh431@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-01-22",
+    "risk_score": 61
+  },
+  "hannah.wong433@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-07-27",
+    "risk_score": 61
+  },
+  "ivan.alvarez271@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-23",
+    "risk_score": 15
+  },
+  "ivan.ito46@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-24",
+    "risk_score": 58
+  },
+  "ivan.mendez689@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-08-09",
+    "risk_score": 36
+  },
+  "ivan.moreau250@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-18",
+    "risk_score": 42
+  },
+  "ivan.novak948@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-16",
+    "risk_score": 45
+  },
+  "ivan.singh90@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-03",
+    "risk_score": 75
+  },
+  "ivan.smith157@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-24",
+    "risk_score": 3
+  },
+  "ivan.smith345@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-13",
+    "risk_score": 76
+  },
+  "ivan.smith724@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-01-10",
+    "risk_score": 9
+  },
+  "ivan.wong438@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-27",
+    "risk_score": 18
+  },
+  "james.brown715@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-07-01",
+    "risk_score": 38
+  },
+  "james.kim123@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-01-17",
+    "risk_score": 52
+  },
+  "james.lund84@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-10-12",
+    "risk_score": 36
+  },
+  "james.novak830@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-11-27",
+    "risk_score": 71
+  },
+  "james.weber381@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-09-22",
+    "risk_score": 83
+  },
+  "james.weber545@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-11",
+    "risk_score": 73
+  },
+  "jonas.alvarez522+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-08-03",
+    "risk_score": null
+  },
+  "jonas.alvarez522@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-04-16",
+    "risk_score": 44
+  },
+  "jonas.brown373@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-05-17",
+    "risk_score": 21
+  },
+  "jonas.clark411@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-23",
+    "risk_score": 66
+  },
+  "jonas.cruz533@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-01-18",
+    "risk_score": 80
+  },
+  "jonas.ito244@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-02-20",
+    "risk_score": 41
+  },
+  "jonas.kim663@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-03-02",
+    "risk_score": 21
+  },
+  "jonas.lund611@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-04-15",
+    "risk_score": 93
+  },
+  "jonas.mendez331@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-06",
+    "risk_score": 96
+  },
+  "jonas.mendez831@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-19",
+    "risk_score": 94
+  },
+  "jonas.novak473@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-03-14",
+    "risk_score": 67
+  },
+  "jonas.petrov374@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-06-22",
+    "risk_score": 67
+  },
+  "jonas.reid937@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-13",
+    "risk_score": 46
+  },
+  "jonas.reid975@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-08-08",
+    "risk_score": 58
+  },
+  "jonas.rossi42@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-09-19",
+    "risk_score": 16
+  },
+  "jonas.shah362@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-25",
+    "risk_score": 46
+  },
+  "jonas.weber406@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-01-08",
+    "risk_score": 69
+  },
+  "lena.alvarez965@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-11-13",
+    "risk_score": 75
+  },
+  "lena.clark607@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-11-19",
+    "risk_score": 63
+  },
+  "lena.clark63@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-08",
+    "risk_score": 50
+  },
+  "lena.clark760@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-10-17",
+    "risk_score": 4
+  },
+  "lena.cruz700@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-03-04",
+    "risk_score": 27
+  },
+  "lena.fox55@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-23",
+    "risk_score": 73
+  },
+  "lena.haddad642@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-05-02",
+    "risk_score": 28
+  },
+  "lena.hale610@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-04-17",
+    "risk_score": 20
+  },
+  "lena.lund204@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-08-25",
+    "risk_score": 35
+  },
+  "lena.mendez483@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-08-18",
+    "risk_score": 71
+  },
+  "lena.mendez889@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-16",
+    "risk_score": 71
+  },
+  "lena.petrov786@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-05-01",
+    "risk_score": 28
+  },
+  "lena.reid787@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-08-17",
+    "risk_score": 10
+  },
+  "lena.reid999@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-27",
+    "risk_score": 45
+  },
+  "lena.weber815@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-04-06",
+    "risk_score": 61
+  },
+  "lena.wong615@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-05-26",
+    "risk_score": 45
+  },
+  "luis.alvarez314@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-10-15",
+    "risk_score": 13
+  },
+  "luis.haddad652@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-11",
+    "risk_score": 62
+  },
+  "luis.ito668@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-01-17",
+    "risk_score": 67
+  },
+  "luis.ito750@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-08-20",
+    "risk_score": 88
+  },
+  "marcus.haddad422@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-21",
+    "risk_score": 63
+  },
+  "marcus.khan590@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-20",
+    "risk_score": 14
+  },
+  "marcus.kim402@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-09-16",
+    "risk_score": 24
+  },
+  "marcus.kim548@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-07-06",
+    "risk_score": 82
+  },
+  "marcus.mendez361@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-04-15",
+    "risk_score": 65
+  },
+  "marcus.moreau976@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-10-21",
+    "risk_score": 76
+  },
+  "marcus.patel985@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-03-01",
+    "risk_score": 83
+  },
+  "marcus.reid299@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-08-24",
+    "risk_score": 38
+  },
+  "marcus.rossi721@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-02-12",
+    "risk_score": 56
+  },
+  "maria.baptiste481@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-07",
+    "risk_score": 54
+  },
+  "maria.baptiste952@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-02-16",
+    "risk_score": 8
+  },
+  "maria.brown464@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-03-10",
+    "risk_score": 59
+  },
+  "maria.clark665@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-27",
+    "risk_score": 14
+  },
+  "maria.haddad481@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-04-22",
+    "risk_score": 44
+  },
+  "maria.hale903@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-11-26",
+    "risk_score": 12
+  },
+  "maria.mendez122@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-07-24",
+    "risk_score": 81
+  },
+  "maria.mendez293@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-04-20",
+    "risk_score": 99
+  },
+  "maria.patel845@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-09-10",
+    "risk_score": 18
+  },
+  "maria.smith174@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-11-08",
+    "risk_score": 45
+  },
+  "maria.weber213@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-07-06",
+    "risk_score": 81
+  },
+  "mei.alvarez383@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-06-17",
+    "risk_score": 56
+  },
+  "mei.brown790@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-21",
+    "risk_score": 22
+  },
+  "mei.brown876@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-10-15",
+    "risk_score": 20
+  },
+  "mei.clark905@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-05-26",
+    "risk_score": 77
+  },
+  "mei.fox928@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-22",
+    "risk_score": 3
+  },
+  "mei.mendez2@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-03-18",
+    "risk_score": 1
+  },
+  "mei.mendez921+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-03-27",
+    "risk_score": null
+  },
+  "mei.mendez921@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-03-02",
+    "risk_score": 72
+  },
+  "mei.moreau91@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-23",
+    "risk_score": 52
+  },
+  "mei.ortiz263@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-03-05",
+    "risk_score": 30
+  },
+  "mei.patel551@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-11-25",
+    "risk_score": 91
+  },
+  "mei.petrov424@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-03-04",
+    "risk_score": 67
+  },
+  "mei.smith499@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-05-15",
+    "risk_score": 91
+  },
+  "nina.hale144@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-04",
+    "risk_score": 57
+  },
+  "nina.hale640@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-08-05",
+    "risk_score": 68
+  },
+  "nina.lund883@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-09",
+    "risk_score": 39
+  },
+  "nina.reid422@example.com": {
+    "company_type": "individual",
+    "last_seen": "2027-03-14",
+    "risk_score": 20
+  },
+  "nina.wong31@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-06-03",
+    "risk_score": 65
+  },
+  "omar.cruz866@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-01",
+    "risk_score": 26
+  },
+  "omar.hale954@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-03-12",
+    "risk_score": 78
+  },
+  "omar.kim764@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-19",
+    "risk_score": 35
+  },
+  "omar.shah535@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-01-02",
+    "risk_score": 45
+  },
+  "omar.shah867@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-11-11",
+    "risk_score": 67
+  },
+  "pedro.clark451@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-10-12",
+    "risk_score": 81
+  },
+  "pedro.haddad831@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-02-09",
+    "risk_score": 13
+  },
+  "pedro.ito679@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-05-01",
+    "risk_score": 5
+  },
+  "pedro.mendez163@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-05-24",
+    "risk_score": 48
+  },
+  "pedro.patel815+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-01-26",
+    "risk_score": null
+  },
+  "pedro.patel815@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-01-02",
+    "risk_score": 90
+  },
+  "pedro.petrov248@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-06-03",
+    "risk_score": 21
+  },
+  "pedro.reid843@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-08-04",
+    "risk_score": 54
+  },
+  "pedro.shah505+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-08-24",
+    "risk_score": null
+  },
+  "pedro.shah505@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-27",
+    "risk_score": 30
+  },
+  "pedro.singh984@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-01-15",
+    "risk_score": 88
+  },
+  "pedro.wong672@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-27",
+    "risk_score": 94
+  },
+  "priya.alvarez547@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-08-20",
+    "risk_score": 58
+  },
+  "priya.clark546@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-09-19",
+    "risk_score": 26
+  },
+  "priya.khan393@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-07-21",
+    "risk_score": 38
+  },
+  "priya.khan579@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-04-15",
+    "risk_score": 93
+  },
+  "raj.alvarez116@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-11-17",
+    "risk_score": 63
+  },
+  "raj.alvarez896@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-03-05",
+    "risk_score": 98
+  },
+  "raj.alvarez938@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-05-03",
+    "risk_score": 44
+  },
+  "raj.brown570@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-10-26",
+    "risk_score": 59
+  },
+  "raj.fox298@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-05-22",
+    "risk_score": 91
+  },
+  "raj.hale649@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-03-14",
+    "risk_score": 67
+  },
+  "raj.lund561+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-04-05",
+    "risk_score": null
+  },
+  "raj.lund561@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-02-17",
+    "risk_score": 69
+  },
+  "raj.mendez101@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-26",
+    "risk_score": 10
+  },
+  "raj.petrov515@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-05-16",
+    "risk_score": 9
+  },
+  "raj.shah469@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-05",
+    "risk_score": 37
+  },
+  "raj.weber90@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-09-03",
+    "risk_score": 75
+  },
+  "raj.wong172@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-19",
+    "risk_score": 72
+  },
+  "sofia.alvarez286@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-08-06",
+    "risk_score": 2
+  },
+  "sofia.baptiste365@example.com": {
+    "company_type": "individual",
+    "last_seen": "2027-03-14",
+    "risk_score": 80
+  },
+  "sofia.clark103@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-06-27",
+    "risk_score": 11
+  },
+  "sofia.clark819@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-08",
+    "risk_score": 69
+  },
+  "sofia.kim375@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-04-13",
+    "risk_score": 54
+  },
+  "sofia.kim748@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-11-21",
+    "risk_score": 12
+  },
+  "sofia.kim85@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-04-21",
+    "risk_score": 13
+  },
+  "sofia.moreau599@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-26",
+    "risk_score": 70
+  },
+  "sofia.ortiz988@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-07-02",
+    "risk_score": 37
+  },
+  "sofia.patel993+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-10-26",
+    "risk_score": null
+  },
+  "sofia.patel993@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-15",
+    "risk_score": 90
+  },
+  "sofia.petrov400@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-04-03",
+    "risk_score": 91
+  },
+  "sofia.shah643@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-09-11",
+    "risk_score": 2
+  },
+  "sofia.smith214@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-04",
+    "risk_score": 44
+  },
+  "tom.alvarez740@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-07-04",
+    "risk_score": 4
+  },
+  "tom.baptiste438@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-05-13",
+    "risk_score": 29
+  },
+  "tom.kim374@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-01-20",
+    "risk_score": 96
+  },
+  "tom.moreau387@example.com": {
+    "company_type": "individual",
+    "last_seen": "2026-06-12",
+    "risk_score": 8
+  },
+  "tom.patel915@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-11-27",
+    "risk_score": 58
+  },
+  "tom.reid69@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-01-12",
+    "risk_score": 99
+  },
+  "tom.reid752@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-02-11",
+    "risk_score": 89
+  },
+  "tom.singh787@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-07-06",
+    "risk_score": 75
+  },
+  "yara.haddad530@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-12",
+    "risk_score": 78
+  },
+  "yara.hale318@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-09-23",
+    "risk_score": 49
+  },
+  "yara.khan258@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-04-21",
+    "risk_score": 63
+  },
+  "yara.reid237@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-11-16",
+    "risk_score": 95
+  },
+  "zoe.alvarez94@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-03-02",
+    "risk_score": 78
+  },
+  "zoe.alvarez992@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-24",
+    "risk_score": 25
+  },
+  "zoe.brown872@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-10-26",
+    "risk_score": 54
+  },
+  "zoe.hale416@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-11",
+    "risk_score": 74
+  },
+  "zoe.ito521@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-06-06",
+    "risk_score": 86
+  },
+  "zoe.kim429@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-08-13",
+    "risk_score": 99
+  },
+  "zoe.ortiz66@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-16",
+    "risk_score": 42
+  },
+  "zoe.petrov308+b@example.com": {
+    "company_type": "unknown",
+    "last_seen": "2026-08-09",
+    "risk_score": null
+  },
+  "zoe.petrov308@example.com": {
+    "company_type": "relocation firm",
+    "last_seen": "2026-06-15",
+    "risk_score": 3
+  },
+  "zoe.petrov394@example.com": {
+    "company_type": "breeder",
+    "last_seen": "2026-08-24",
+    "risk_score": 49
+  },
+  "zoe.petrov593@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-05-18",
+    "risk_score": 90
+  },
+  "zoe.singh381@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-03-15",
+    "risk_score": 2
+  },
+  "zoe.weber519@example.com": {
+    "company_type": "rescue",
+    "last_seen": "2026-02-19",
+    "risk_score": 38
+  }
+}

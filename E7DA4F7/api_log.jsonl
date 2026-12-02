@@ -1,0 +1,15 @@
+{"t": 1796218654.41, "code": 200, "path": "/batch?emails=omar.hale954%40example.com%2Cchen.lund713%40ex", "credits_left": 109}
+{"t": 1796218659.07, "code": 200, "path": "/batch?emails=mei.ortiz263%40example.com%2Cdev.rossi803%40ex", "credits_left": 107}
+{"t": 1796218661.09, "code": 200, "path": "/batch?emails=dev.fox452%40example.com%2Ctom.singh787%40exam", "credits_left": 105}
+{"t": 1796218666.04, "code": 200, "path": "/batch?emails=emily.singh769%40example.com%2Czoe.petrov308%2", "credits_left": 103}
+{"t": 1796218667.51, "code": 200, "path": "/batch?emails=zoe.weber519%40example.com%2Csofia.smith214%40", "credits_left": 101}
+{"t": 1796218668.09, "code": 200, "path": "/batch?emails=carlos.lund996%40example.com%2Clena.hale610%40", "credits_left": 99}
+{"t": 1796218670.14, "code": 200, "path": "/batch?emails=james.weber381%40example.com%2Czoe.petrov593%4", "credits_left": 97}
+{"t": 1796218672.2, "code": 200, "path": "/batch?emails=aisha.ito757%40example.com%2Cyara.hale318%40ex", "credits_left": 95}
+{"t": 1796218674.25, "code": 410, "path": "/batch?emails=raj.alvarez116%40example.com%2Czoe.petrov394%4", "credits_left": 95}
+{"t": 1796218677.4, "code": 200, "path": "/batch?addrs=raj.alvarez116%40example.com%2Czoe.petrov394%40", "credits_left": 93}
+{"t": 1796218678.35, "code": 200, "path": "/batch?addrs=jonas.mendez831%40example.com%2Cdana.haddad285%", "credits_left": 91}
+{"t": 1796218680.41, "code": 200, "path": "/batch?addrs=dana.moreau175%40example.com%2Cmaria.haddad481%", "credits_left": 89}
+{"t": 1796218682.46, "code": 200, "path": "/batch?addrs=emily.shah707%40example.com%2Channah.ortiz429%2", "credits_left": 87}
+{"t": 1796218684.51, "code": 500, "path": "/batch?addrs=lena.haddad642%40example.com%2Cemily.lund679%40", "credits_left": 87}
+{"t": 1796218686.56, "code": 200, "path": "/batch?addrs=lena.haddad642%40example.com%2Cemily.lund679%40", "credits_left": 85}
