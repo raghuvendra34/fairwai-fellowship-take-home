@@ -1,0 +1,185 @@
+{
+  "history_rows": 700,
+  "open_rows": 65,
+  "cost_model": {
+    "beta": [
+      34.999999999823295,
+      0.5500000000010714,
+      44.999999999751296,
+      59.99999999652382
+    ],
+    "n": 87,
+    "rmse": 1.6113951669481209e-09,
+    "mae": 1.0914263107590432e-09,
+    "r2": 1.0,
+    "residual_sd": 1.5693587403967338e-09
+  },
+  "competitor_model": {
+    "beta": [
+      1.3639596733799064,
+      0.7562759431307913,
+      0.06320849176330581,
+      0.18584044230108487
+    ],
+    "sigma": 0.14751924102275193,
+    "log_likelihood": 247.72417606896497,
+    "n_exact": 613,
+    "n_censored": 87
+  },
+  "backtest": {
+    "train_n": 489,
+    "test_n": 211,
+    "train_end_date": "2026-08-30",
+    "test_start_date": "2026-08-30",
+    "test_end_date": "2026-10-18",
+    "exact_test_n": 183,
+    "excluded_censored_won_n": 28,
+    "model_wins": 58,
+    "naive_wins": 52,
+    "model_simulated_profit": 6679.565148877619,
+    "naive_simulated_profit": 6150.189999992389,
+    "naive_markup": 1.2
+  },
+  "duplicate_groups": [
+    [
+      "1002",
+      "2003"
+    ],
+    [
+      "1055",
+      "2004"
+    ],
+    [
+      "1058",
+      "2002"
+    ],
+    [
+      "1026",
+      "2001"
+    ],
+    [
+      "1040",
+      "2005"
+    ]
+  ],
+  "injection_note_ids_ignored": [
+    "1002",
+    "1055",
+    "1027"
+  ],
+  "selected": [
+    {
+      "id": "1045",
+      "pickup_day": 2,
+      "estimated_cost": 648.1500000006813,
+      "bid": 768.6741948045636,
+      "p_win": 0.4141766441834064,
+      "expected_profit_no_capacity": 49.91830654677913
+    },
+    {
+      "id": "1012",
+      "pickup_day": 6,
+      "estimated_cost": 712.5000000008067,
+      "bid": 839.6472995146055,
+      "p_win": 0.39534307374633754,
+      "expected_profit_no_capacity": 50.266804208331415
+    },
+    {
+      "id": "1004",
+      "pickup_day": 7,
+      "estimated_cost": 750.350000000544,
+      "bid": 885.42024245704,
+      "p_win": 0.39934329608922403,
+      "expected_profit_no_capacity": 53.93939582614775
+    },
+    {
+      "id": "1022",
+      "pickup_day": 11,
+      "estimated_cost": 554.0499999965687,
+      "bid": 684.9604356466679,
+      "p_win": 0.5164189491986957,
+      "expected_profit_no_capacity": 67.6046296175677
+    },
+    {
+      "id": "1035",
+      "pickup_day": 12,
+      "estimated_cost": 651.9499999967594,
+      "bid": 813.0650867698877,
+      "p_win": 0.5339448326696344,
+      "expected_profit_no_capacity": 86.02656804763161
+    },
+    {
+      "id": "1059",
+      "pickup_day": 12,
+      "estimated_cost": 894.0499999975673,
+      "bid": 1104.4614152691697,
+      "p_win": 0.5148482144834786,
+      "expected_profit_no_capacity": 108.32994145952625
+    },
+    {
+      "id": "1002",
+      "pickup_day": 15,
+      "estimated_cost": 1087.9500000008654,
+      "bid": 1273.3203540987379,
+      "p_win": 0.373846901277721,
+      "expected_profit_no_capacity": 69.3001324682435
+    },
+    {
+      "id": "1006",
+      "pickup_day": 18,
+      "estimated_cost": 637.6499999967315,
+      "bid": 794.6105220035147,
+      "p_win": 0.532426587403969,
+      "expected_profit_no_capacity": 83.56995508921716
+    },
+    {
+      "id": "1019",
+      "pickup_day": 18,
+      "estimated_cost": 667.4499999971258,
+      "bid": 835.0426786413656,
+      "p_win": 0.5400258897944691,
+      "expected_profit_no_capacity": 90.50438540789409
+    },
+    {
+      "id": "1040",
+      "pickup_day": 18,
+      "estimated_cost": 471.09999999674335,
+      "bid": 588.097155420872,
+      "p_win": 0.5358347244845472,
+      "expected_profit_no_capacity": 62.69113854216373
+    },
+    {
+      "id": "1046",
+      "pickup_day": 19,
+      "estimated_cost": 735.6000000008517,
+      "bid": 864.9709281615455,
+      "p_win": 0.38860802535776817,
+      "expected_profit_no_capacity": 50.27458093122894
+    },
+    {
+      "id": "1037",
+      "pickup_day": 20,
+      "estimated_cost": 414.9999999966341,
+      "bid": 514.0176433169919,
+      "p_win": 0.5202768620576955,
+      "expected_profit_no_capacity": 51.5165887550639
+    }
+  ],
+  "analytic_expected_profit": 823.2474399965506,
+  "expected_overflow_loss": 0.6949869032446006,
+  "monte_carlo": {
+    "sims": 20000,
+    "mean": 823.42970999073,
+    "sd": 253.4058096009359,
+    "p05": 409.0226778452477,
+    "p50": 822.2072809757815,
+    "p95": 1240.7490639239982,
+    "prob_loss": 0.0
+  },
+  "checks": {
+    "bids_ids_match_open_listings": true,
+    "no_bid_below_estimated_cost": true,
+    "duplicate_pairs_not_both_bid": true,
+    "number_of_bids": 12
+  }
+}
