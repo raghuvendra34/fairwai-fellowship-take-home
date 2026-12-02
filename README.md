@@ -1,16 +1,14 @@
-# FairwAI Assignment
+# FairwAI Fellowship Take-Home
 
-Completed take-home exercises for the FairwAI Fellowship: a leads-cleaning/enrichment pipeline and a marketplace bidding model.
+Completed take-home exercises for the FairwAI Fellowship: a leads-cleaning and enrichment pipeline, and a marketplace bidding model.
 
-![Build](https://img.shields.io/badge/build-[TODO]-lightgrey)
-![License](https://img.shields.io/badge/license-[TODO]-lightgrey)
-![Version](https://img.shields.io/badge/version-[TODO]-lightgrey)
+**Stack:** Python 3 · **Status:** Completed · **License:** All rights reserved
 
 ## Overview & Key Features
 
-This repository contains completed deliverables for two Python exercises.
+This repository contains completed deliverables for two Python exercises by Raghuvendra Kumar.
 
-- **Exercise 1 — Automation and data:** cleans and de-duplicates pet-transport leads, enriches valid leads through a local service client with disk caching, writes an audit file for removed/merged rows, and reports expected revenue.
+- **Exercise 1 — Automation and data:** cleans and de-duplicates pet-transport leads, enriches valid leads through a local service client with disk caching, writes an audit file for removed and merged rows, and reports expected revenue.
 - **Exercise 2 — Marketplace bidding:** estimates job cost from won jobs, estimates competitor prices with a censored log-normal model, chooses bids by expected profit, avoids duplicate-trip double bidding, prices capacity overflow, and backtests against a naive baseline.
 
 Verified headline results:
@@ -26,22 +24,23 @@ Verified headline results:
 ```text
 .
 ├── README.md
+├── README_SUBMISSION.md
 ├── E7DA4F7/
 │   ├── pipeline.py          # Exercise 1 cleaning, de-duplication, enrichment client
 │   ├── test_pipeline.py     # Exercise 1 unit tests, including mocked enrichment client
 │   ├── leads_clean.csv      # Cleaned, de-duplicated, enriched leads
-│   ├── removed.csv          # Removed/merged row audit
+│   ├── removed.csv          # Removed and merged row audit
 │   ├── api_log.jsonl        # Enrichment service log
 │   ├── enrich_cache.json    # Cached enrichment results; reruns spend no credits
 │   └── NOTES.md             # Exercise 1 decisions, uncertainty, verification
 └── M7DA4F7/
-    ├── bidding.py           # Exercise 2 cost/competitor models and bid selection
+    ├── bidding.py           # Exercise 2 cost and competitor models, bid selection
     ├── bids.csv             # Bid for every open listing; blank means skip
     ├── model_diagnostics.json
     └── NOTES.md             # Exercise 2 method, backtest, uncertainty
 ```
 
-Original exercise input files are not included in this completed-deliverables package.
+Original exercise input files are not included in this repository.
 
 ## Installation & Setup
 
@@ -53,8 +52,8 @@ Prerequisites:
 Clone the repository:
 
 ```bash
-git clone [TODO: repository-url]
-cd [TODO: repository-directory]
+git clone https://github.com/raghuvendra34/fairwai-fellowship-take-home.git
+cd fairwai-fellowship-take-home
 ```
 
 Configuration:
@@ -86,7 +85,7 @@ cd E7DA4F7
 python3 pipeline.py --live
 ```
 
-Run Exercise 2, with the original history/open-listings inputs present:
+Run Exercise 2, with the original history and open-listings inputs present:
 
 ```bash
 cd M7DA4F7
@@ -95,7 +94,7 @@ python3 bidding.py
 
 ## Testing & Contributing
 
-Tests:
+Run the Exercise 1 test suite:
 
 ```bash
 cd E7DA4F7
@@ -104,10 +103,14 @@ python3 -m unittest -v test_pipeline.py
 
 Exercise 2 verification is summarised in `M7DA4F7/NOTES.md` and `M7DA4F7/model_diagnostics.json`, including bid-id matching, duplicate-pair checks, no-bid-below-estimated-cost checks, and a time-based backtest.
 
-Contributing: [TODO]
+This is a take-home submission repository, so external contributions are not being accepted.
 
 ## License & Contact
 
-License: [TODO]
+License: All rights reserved. This repository is shared for FairwAI Fellowship take-home review.
 
-Maintainer/contact: [TODO]
+Maintainer: Raghuvendra Kumar
+
+- Email: raghuvendrakumar34@gmail.com
+- GitHub: https://github.com/raghuvendra34
+- LinkedIn: https://www.linkedin.com/in/raghuvendra-kumar-76919128a/
